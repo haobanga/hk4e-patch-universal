@@ -24,5 +24,4 @@ jobs:
         with:
           name: build-release
           path: |
-            target/release/*.exe
-            !target/release/*.d
+            target/release/*.dll
